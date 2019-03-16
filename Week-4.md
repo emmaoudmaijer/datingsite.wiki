@@ -20,3 +20,10 @@ IntelliSense for CSS class names in HTML: CSS class name completion for the HTML
 * Dark mode: Dark color theme.
 
 ## Difference between stylistic errors and syntax errors:
+
+Stylistic errors are small errors, for example if you're forgetting a ;. You're program keeps working if you make this kind of mistake.
+
+Syntax errors are bigger errors. For example, if you write **va** while it must be **var**. If you have this type of error you're program stops running.
+
+## My linter:
+I chose Eslint for my own project. I was already familiar with this and there were good reviews about it.
