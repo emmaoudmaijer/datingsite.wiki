@@ -69,7 +69,7 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
 ## Huisstijl Pepper:
 
 ### Logo:
-![logopepper(/Users/emmaoudmaijer/Desktop/pepper.png)
+![logopepper](/Users/emmaoudmaijer/Desktop/pepper.png)
 
 ### Kleuren:
 * Button: #fc1d6c
@@ -79,18 +79,18 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
 
 #### Fonts:
 * Header:
-**Font family:** Lucidia, sans-serif 
-**Font-weight:** 800
-**font-size:** 27px
+  * **Font family:** Lucidia, sans-serif 
+  * **Font-weight:** 800
+  * **font-size:** 27px
 
 * body:
-**Font-size:** 14px
-**Font-family:** Lucidia, sans-serif
+  * **Font-size:** 14px
+  * **Font-family:** Lucidia, sans-serif
 
 * Titel blokken:
-**Font-size:** 20px
-**Font-weight:** 500
-**Line-height:** 26px
+  * **Font-size:** 20px
+  * **Font-weight:** 500
+  * **Line-height:** 26px
 
 Afbeeldingen:
 ![]()
