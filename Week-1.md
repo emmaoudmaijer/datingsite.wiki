@@ -73,9 +73,13 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
 
 ### Kleuren:
 * Button: #fc1d6c
+![]()
 * Linkjes en iconen: #40b2b8
+![]()
 * text header: #fff	
+![]()
 * Text in blokken: #282828
+![]()
 
 #### Fonts:
 * Header:
@@ -93,11 +97,10 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
   * **Line-height:** 26px
 
 Afbeeldingen:
-![]()
-![]()
-![]()
-![]()
-![]()
-![]()
+![](/Users/emmaoudmaijer/Desktop/moodboard.png)
+![pepper](/Users/emmaoudmaijer/Documents/datingsite/images/pepper.jpg)
+![](/Users/emmaoudmaijer/Desktop/icoon.png)
+![](/Users/emmaoudmaijer/Desktop/icoon2.png)
+![](/Users/emmaoudmaijer/Desktop/icoon3.png)
+![](/Users/emmaoudmaijer/Desktop/icoon4.png)
 	
-
