@@ -1,5 +1,7 @@
 # Onderzoek datingsites
 
+Ik heb 5 datingsites onderzocht. Ze zijn allemaal verschillend maar hebben hetzelfde doel.
+
 ## Tinder
 ![tinder](/Users/emmaoudmaijer/Desktop/tinder.png)
 
