@@ -26,4 +26,18 @@ Stylistic errors are small errors, for example if you're forgetting a ;. You're 
 Syntax errors are bigger errors. For example, if you write **va** while it must be **var**. If you have this type of error you're program stops running.
 
 ## My linter:
-I chose Eslint for my own project. I was already familiar with this and there were good reviews about it.
+I chose Eslint for my own project. I was already a little bit familiar with this and there were good reviews about it.
+
+Linting tools like ESLint allow developers to discover problems with their JavaScript code without executing it.
+The primary reason ESLint was created was to allow developers to create their own linting rules. ESLint is designed to have all rules completely pluggable. You can easy install Eslint via npm packages.
+
+### What is good about Eslint:
+* Rule API is used both by bundled and custom rules.
+* Additional rules and formatters can be specified at runtime.
+* Rules and formatters don't have to be bundled to be used
+
+* Every rule can be turned off or on.
+* Every rule can be set to a warning or error individually
+
+* ESLint does not promote any particular coding style
+* Any bundled rules are generalizable
