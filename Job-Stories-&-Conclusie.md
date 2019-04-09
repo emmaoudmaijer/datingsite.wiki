@@ -20,4 +20,4 @@ Ik heb verschillende job stories bedacht en deze in verschillende categorieën o
 
 
 ## Conclusie/ gekozen job story:
-Ik heb gekozen om de job story "Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date zodat ik daar ook op gematcht kan worden." uit te werken.
+Ik heb gekozen om de job story >Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date zodat ik daar ook op gematcht kan worden. uit te werken.
