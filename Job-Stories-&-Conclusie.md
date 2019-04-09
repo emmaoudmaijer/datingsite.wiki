@@ -1,6 +1,6 @@
 # Job stories:
 
-** Doelgroep ***: 
+** Doelgroep: ** 
 Studenten
 
 Ik heb verschillende job stories bedacht en deze in verschillende categorieën opgedeeld.
