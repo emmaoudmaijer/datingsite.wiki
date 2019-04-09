@@ -37,5 +37,4 @@ Afbeeldingen:
 ![](/Users/emmaoudmaijer/Desktop/icoon4.png)
 
 ##Moodboard
-Inline-style: 
 ![moodboard](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "moldboard")
