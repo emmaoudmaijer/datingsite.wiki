@@ -1,5 +1,8 @@
 # Job stories:
 
+** Doelgroep ***: 
+Studenten
+
 Ik heb verschillende job stories bedacht en deze in verschillende categorieën opgedeeld.
 
 ## Account aanmaken
@@ -20,7 +23,17 @@ Ik heb verschillende job stories bedacht en deze in verschillende categorieën o
 
 
 ## Conclusie/ gekozen job story:
-Ik heb gekozen om de job story 
+Ik heb gekozen om deze job story uit te werken:
 >Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date zodat ik daar ook op gematcht kan worden. 
 
-uit te werken. Dit leek mij een juiste keuze omdat ik me focus op het registreren van een account en je voorkeuren opgeven natuurlijk wel belangrijk is om te kunnen matchen met iemand anders.
+Dit leek mij een juiste keuze omdat ik me focus op het registreren van een account en je voorkeuren opgeven natuurlijk wel belangrijk is om te kunnen matchen met iemand anders. Ik zou ook kunnen matchen door zelf te filteren naar interesses, maar het leek mij leuk dat je al gematcht word op basis van de interesses die je in vult tijdens het registreren. 
+
+##Aanpak & hoe ga ik dit maken:
+
+- [x] Formulier maken
+- [x] Algemene gegevens op het formulier zetten
+- [x] Fieldset met interesses die je kan invullen, op basis van foto's die je ziet.
+- [x] Account kunnen aanmaken
+- [x] Inloggen met dat account
+- [x] Pagina met interesses waar je gematcht word
+
