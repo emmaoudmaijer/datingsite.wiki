@@ -37,5 +37,5 @@ Afbeeldingen:
 ![](/Users/emmaoudmaijer/Desktop/icoon4.png)
 
 ##Moodboard
-![alt text][moodboard]
-[moodboard]:/Users/emmaoudmaijer/Downloads/export_moodboard-1HdR91.png
+Inline-style: 
+![moodboard](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "moldboard")
