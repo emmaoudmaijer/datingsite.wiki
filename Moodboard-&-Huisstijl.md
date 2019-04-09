@@ -37,4 +37,5 @@ Afbeeldingen:
 ![](/Users/emmaoudmaijer/Desktop/icoon4.png)
 
 ##Moodboard
-![[/Users/emmaoudmaijer/Downloads/export_moodboard-1HdR91.png]]
+![alt text][moodboard]
+[moodboard]:/Users/emmaoudmaijer/Downloads/export_moodboard-1HdR91.png
