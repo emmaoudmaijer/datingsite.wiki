@@ -32,6 +32,7 @@ Linting tools like ESLint allow developers to discover problems with their JavaS
 The primary reason ESLint was created was to allow developers to create their own linting rules. ESLint is designed to have all rules completely pluggable. You can easy install Eslint via npm packages.
 
 ### What is good about Eslint:
+
 * Rule API is used both by bundled and custom rules.
 * Additional rules and formatters can be specified at runtime.
 * Rules and formatters don't have to be bundled to be used
@@ -41,3 +42,5 @@ The primary reason ESLint was created was to allow developers to create their ow
 
 * ESLint does not promote any particular coding style
 * Any bundled rules are generalizable
+
+## My rules
