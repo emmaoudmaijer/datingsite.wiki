@@ -5,12 +5,16 @@
 
 ### Kleuren:
 * Button: #fc1d6c
+
 ![roze](images/roze.png)
 * Linkjes en iconen: #40b2b8
+
 ![blauw](images/blauw.png)
 * text header: #fff	
 ![wit](images/wit.png)
+
 * Text in blokken: #282828
+
 ![grijs](images/grijs.png)
 
 #### Fonts:
