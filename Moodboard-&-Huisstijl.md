@@ -38,4 +38,4 @@ Afbeeldingen:
 
 ## Moodboard
 
-![moodboard](https://github.com/adam-p/markdown-here/raw/master/src/common/images/icon48.png "moldboard")
+![moodboard](images/moodboard.png "moldboard")

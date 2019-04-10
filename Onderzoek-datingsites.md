@@ -3,7 +3,7 @@
 Ik heb 5 datingsites onderzocht. Ze zijn allemaal verschillend maar hebben hetzelfde doel.
 
 ## Tinder
-![tinder](images/)
+![tinder](images/tinder.png)
 
 ### User intentions:
 De meeste mensen die tinder gebruiken zijn op zoek naar een date die kan leiden tot een lange relatie.
@@ -15,7 +15,7 @@ Op tinder kan je zoeken naar mannen, vrouwen of mannen en vrouwen. Ook kan je fi
 Op tinder komen er foto’s langs van mensen waarop je hebt gefilterd. Je kunt deze foto’s naar rechts swipen als je iemand leuk vind, of naar links swipen als je iemand niet leuk vind. Uiteindelijk als de persoon die jij hebt geliked jou terug liked, heb je een match en kan je gaan praten met elkaar.
 
 ## Happn
-![happen](images/)
+![happen](images/happen_logo.png)
 
 ### User intentions:
 De meeste mensen die Happn gebruiken zijn op zoek naar mensen die ze onderweg tegen zijn gekomen en zijn op zoek naar een date, langere relatie. 
