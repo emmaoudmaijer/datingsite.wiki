@@ -26,4 +26,4 @@
 
 9. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
-10. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+10. [Reflectie](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
