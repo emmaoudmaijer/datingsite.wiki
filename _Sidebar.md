@@ -6,7 +6,7 @@
 
  **Week 2**
 
-3. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+3. [Job stories & conclusie](https://github.com/emmaoudmaijer/datingsite/wiki/Job-Stories-&-Conclusie)
 
 4. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
