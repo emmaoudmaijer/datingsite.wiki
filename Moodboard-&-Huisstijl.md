@@ -5,12 +5,17 @@
 
 ### Kleuren:
 * Button: #fc1d6c
+
 ![roze](images/roze.png)
 * Linkjes en iconen: #40b2b8
+
 ![blauw](images/blauw.png)
 * text header: #fff	
+
 ![wit](images/wit.png)
+
 * Text in blokken: #282828
+
 ![grijs](images/grijs.png)
 
 #### Fonts:
@@ -28,12 +33,17 @@
   * **Font-weight:** 500
   * **Line-height:** 26px
 
-Afbeeldingen:
+### Afbeeldingen:
+
 ![moodboard](images/moodboard2.png)
 ![pepper](images/pepper2.png)
+
 ![icoon](images/icoon1.png)
+
 ![icoon](images/icoon2.png)
+
 ![icoon](images/icoon3.png)
+
 ![icoon](images/icoon4.png)
 
 ## Moodboard
