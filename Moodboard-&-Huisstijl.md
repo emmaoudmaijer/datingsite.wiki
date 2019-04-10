@@ -33,7 +33,7 @@
   * **Font-weight:** 500
   * **Line-height:** 26px
 
-###Afbeeldingen:
+### Afbeeldingen:
 
 ![moodboard](images/moodboard2.png)
 ![pepper](images/pepper2.png)
