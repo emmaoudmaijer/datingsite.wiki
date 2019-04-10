@@ -11,6 +11,7 @@
 
 ![blauw](images/blauw.png)
 * text header: #fff	
+
 ![wit](images/wit.png)
 
 * Text in blokken: #282828
@@ -35,9 +36,13 @@
 Afbeeldingen:
 ![moodboard](images/moodboard2.png)
 ![pepper](images/pepper2.png)
+
 ![icoon](images/icoon1.png)
+
 ![icoon](images/icoon2.png)
+
 ![icoon](images/icoon3.png)
+
 ![icoon](images/icoon4.png)
 
 ## Moodboard
