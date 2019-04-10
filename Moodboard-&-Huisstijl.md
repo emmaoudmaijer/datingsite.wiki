@@ -1,17 +1,17 @@
 ## Huisstijl Pepper:
 
 ### Logo:
-![logopepper](/Users/emmaoudmaijer/Desktop/pepper.png)
+![logopepper](images/pepper.png)
 
 ### Kleuren:
 * Button: #fc1d6c
-![]()
+![roze](images/roze.png)
 * Linkjes en iconen: #40b2b8
-![]()
+![blauw](images/blauw.png)
 * text header: #fff	
-![]()
+![wit](images/wit.png)
 * Text in blokken: #282828
-![]()
+![grijs](images/grijs.png)
 
 #### Fonts:
 * Header:
@@ -29,13 +29,13 @@
   * **Line-height:** 26px
 
 Afbeeldingen:
-![](/Users/emmaoudmaijer/Desktop/moodboard.png)
-![pepper](/Users/emmaoudmaijer/Documents/datingsite/images/pepper.jpg)
-![](/Users/emmaoudmaijer/Desktop/icoon.png)
-![](/Users/emmaoudmaijer/Desktop/icoon2.png)
-![](/Users/emmaoudmaijer/Desktop/icoon3.png)
-![](/Users/emmaoudmaijer/Desktop/icoon4.png)
+![moodboard](images/moodboard2.png)
+![pepper](images/pepper2.png)
+![icoon](images/icoon1.png)
+![icoon](images/icoon2.png)
+![icoon](images/icoon3.png)
+![icoon](images/icoon4.png)
 
 ## Moodboard
 
-![moodboard](images/moodboard.png "moldboard")
+![moodboard](images/moodboard.png)
