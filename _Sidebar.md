@@ -24,6 +24,6 @@
 
 **Week 5**
 
-9. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+9. [Test & resultaten](https://github.com/emmaoudmaijer/datingsite/wiki/Test-&-resultaten)
 
 10. [Reflectie](https://github.com/emmaoudmaijer/datingsite/wiki/Reflectie)
