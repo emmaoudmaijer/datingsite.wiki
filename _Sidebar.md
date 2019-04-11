@@ -20,7 +20,7 @@
 
 7. [Code reviews](https://github.com/emmaoudmaijer/datingsite/wiki/Code-Reviews-&-Collaborating)
 
-8. [Datamodel](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+8. [Datamodel](https://github.com/emmaoudmaijer/datingsite/wiki/Datamodel)
 
 **Week 5**
 
