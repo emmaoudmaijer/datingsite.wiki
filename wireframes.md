@@ -1,1 +1,1 @@
-.
+![Sitemap](images/sitemap.datingsite.png)
