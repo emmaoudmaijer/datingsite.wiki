@@ -8,7 +8,7 @@
 
 3. [Job stories & conclusie](https://github.com/emmaoudmaijer/datingsite/wiki/Job-Stories-&-Conclusie)
 
-4. [Wireframes](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+4. [Wireframes](https://github.com/emmaoudmaijer/datingsite/wiki/wireframes)
 
  **Week 3**
 
