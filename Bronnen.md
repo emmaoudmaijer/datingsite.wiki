@@ -1,1 +1,1 @@
-![Schermen](https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm'>Designed by Macrovector)
+![Schermen](https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm')
