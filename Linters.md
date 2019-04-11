@@ -43,3 +43,35 @@ The primary reason ESLint was created was to allow developers to create their ow
 * ESLint does not promote any particular coding style
 * Any bundled rules are generalizable
 
+## My rules
+
+```
+"eslintConfig": {
+  "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true,
+    "node": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": 2018
+  },
+  "rules": {
+    "indent": [
+      "error",
+      "tab"
+    ],
+    "linebreak-style": [
+      "error",
+      "unix"
+    ],
+    "quotes": [
+      "error",
+      "single"
+    ],
+    "no-var": "error"
+  }
+ }
+}
+```
