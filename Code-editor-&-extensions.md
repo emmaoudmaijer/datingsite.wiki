@@ -44,14 +44,6 @@ Vs code is nog steeds makkelijk te gebruiken, maar bevat veel meer features dan 
     ],
     "no-var": "error"
   }
-},
-"stylelint": {
-  "extends": "stylelint-config-standard",
-  "rules": {
-    "indentation": "tab",
-    "number-leading-zero": "never",
-    "no-descending-specificity": null
-  }
-}
+ }
 }
 ```
