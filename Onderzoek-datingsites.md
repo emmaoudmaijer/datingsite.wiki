@@ -147,12 +147,12 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
 5. Afspreken. 
 
 ### Plus en minpunten Pepper
-+ Gebruikersvriendelijk 
-+ Betrouwbaar (veilig)
-+ Populair
-+ Match op basis van foto's/beelden
-+ Gratis
+* + Gebruikersvriendelijk 
+* + Betrouwbaar (veilig)
+* + Populair
+* + Match op basis van foto's/beelden
+* + Gratis
 
-- Alleen in Nederland
-- Jongeren en ook ouderen
-- Niet zo veel mogelijkheden bij gratis gebruik
+* - Alleen in Nederland
+* - Jongeren en ook ouderen
+* - Niet zo veel mogelijkheden bij gratis gebruik
