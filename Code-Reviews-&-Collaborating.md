@@ -1,4 +1,4 @@
-##Branch-workflow
+## Branch-workflow
 Het kernidee achter de Feature Branch-workflow is dat alle ontwikkeling van functies plaatsvindt in een speciale branch in plaats van de master branch. Deze vertakking maakt het voor meerdere ontwikkelaars gemakkelijk om aan een bepaalde functie te werken zonder de hoofdcode base te verstoren.
 
 ## Pull request
