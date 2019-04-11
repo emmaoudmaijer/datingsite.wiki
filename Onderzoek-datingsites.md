@@ -67,4 +67,5 @@ Pepper is anders dan andere datingsites. Bij Pepper maak je een collage van jouw
 Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en ik vind pepper het leukste concept hebben om met elkaar te matchen.
 
 
-	
+## Competitor analysis & User actions
+
