@@ -8,11 +8,11 @@
 
 3. [Job stories & conclusie](https://github.com/emmaoudmaijer/datingsite/wiki/Job-Stories-&-Conclusie)
 
-4. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+4. [Wireframes](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
  **Week 3**
 
-5. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+5. [Linters](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
 6. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
@@ -20,7 +20,7 @@
 
 7. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
-8. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+8. [Datamodel](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
 **Week 5**
 
