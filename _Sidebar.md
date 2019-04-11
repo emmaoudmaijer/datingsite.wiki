@@ -2,7 +2,7 @@
 
 1. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
-2. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+2. [Huisstijl & moodboard](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
  **Week 2**
 
