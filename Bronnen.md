@@ -1,1 +1,19 @@
-![Schermen](https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm')
+* https://tinder.com
+
+* https://www.parship.nl
+
+* https://www.lexa.nl
+
+* https://www.pepper.nl
+
+* https://www.happn.com/en/
+
+* https://mythemeshop.com/blog/code-editors/
+
+* https://code.visualstudio.com
+
+* https://eslint.org
+
+* https://www.codereadability.com/what-are-javascript-linters/
+
+* https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm'>Designed by Macrovector
