@@ -18,7 +18,7 @@
 
 **Week 4**
 
-7. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+7. [Code reviews](https://github.com/emmaoudmaijer/datingsite/wiki/Code-Reviews-&-Collaborating)
 
 8. [Datamodel](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
