@@ -23,15 +23,17 @@ Op tinder komen er foto’s langs van mensen waarop je hebt gefilterd. Je kunt d
 4. Account upgraden als je meer wilt of wijzigen.
 
 ### Plus en min punten Tinder
+```
 + Makkelijk te gebruiken 
 + Breed publiek
 + Werelwijd gebruikt
 + Gratis te gebruiken
-
+```
+```
 - Je kiest op uiterlijk
 - Er kunnen makkelijk nep profielen aangemaakt worden (niet veilig)
 - Alleen chatten als je een match bent
-
+```
 ## Happn
 ![happn](images/happen_logo.png)
 
@@ -52,14 +54,17 @@ Happn gebruikt je locatie om mensen voor te stellen op de datingsite. Als je lan
 5. Afspreken
 
 ### Plus en min punten Happn
+```
 + Makkelijk te gebruiken 
 + Gratis te gebruiken
 + Werelwijd gebruikt
 + Mensen benaderen gaat niet heel soepel
-
+```
+```
 - Niet heel betrouwbaar
 - Niet zo veel aanbod
 - Locatievoorzieningen worden gebruikt.
+```
 
 ## Parship
 ![Parship](images/parship.png)
@@ -84,15 +89,17 @@ Bij Parship kan je de zoekresultaten afstemmen op geslacht, lengte, leeftijd, ro
 5. Afspreken.
 
 ### Plus en minpunten Parship
+```
 + Weinig/ geen jongeren 
 + Betrouwbaar (veilig)
 + Je wordt gematched op persoonlijkheid
 + Gebruikers krijgen tips
-
+```
+```
 - Alleen in Nederland
 - Weinig jongeren
 - Vragenlijst duurt lang
-
+```
 ## Lexa
 ![lexa](images/lexa.png)
 
@@ -115,15 +122,17 @@ Je kunt na inschrijven en voltooien van je profiel zelf op zoek gaan naar de Lex
 5. Afspreken. 
 
 ### Plus en minpunten Lexa
+```
 + Gratis te gebruiken 
 + Heel populair
 + Betrouwbaar (veilig)
 + App en website
 + Door heel Nederland
-
+```
+```
 - Gratis membership heeft niet zo veel mogelijkheden
 - Niet wereldwijd
-
+```
 ## Pepper
 ![pepper](images/pepper.png)
 
@@ -147,12 +156,16 @@ Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en 
 5. Afspreken. 
 
 ### Plus en minpunten Pepper
-* + Gebruikersvriendelijk 
-* + Betrouwbaar (veilig)
-* + Populair
-* + Match op basis van foto's/beelden
-* + Gratis
+```
+ + Gebruikersvriendelijk 
+ + Betrouwbaar (veilig)
+ + Populair
+ + Match op basis van foto's/beelden
+ + Gratis
+```
 
-* - Alleen in Nederland
-* - Jongeren en ook ouderen
-* - Niet zo veel mogelijkheden bij gratis gebruik
+```
+ - Alleen in Nederland
+ - Jongeren en ook ouderen
+ - Niet zo veel mogelijkheden bij gratis gebruik
+```
