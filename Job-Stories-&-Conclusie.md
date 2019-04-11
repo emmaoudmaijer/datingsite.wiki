@@ -15,8 +15,8 @@ Wanneer ik een account aanmaak wil ik een foto kunnen uploaden,
  zodat andere mij kunnen zien.
 ```
 ```
-Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date,
- zodat ik daar ook op gematcht kan worden.
+Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk 
+lijkt om te doen op een date, zodat ik daar ook op gematcht kan worden.
 ```
 ```
 Wanneer ik een account aanmaak wil ik niet super veel invullen,
@@ -33,8 +33,8 @@ Wanneer ik een date zoek wil ik zien wat diegene leuk vind om te doen als date,
 zodat ik kan zien of dat echt overeen komt met mijn interesse. 
 ```
 ```
-Wanneer ik gematcht word met iemand wil ik alle interesses van diegene nog eens zien,
-zodat ik deze kan vergelijken.
+Wanneer ik gematcht word met iemand wil ik alle interesses van diegene nog eens 
+zien, zodat ik deze kan vergelijken.
 ```
 
 ## Conclusie/ gekozen job story:
