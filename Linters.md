@@ -43,4 +43,3 @@ The primary reason ESLint was created was to allow developers to create their ow
 * ESLint does not promote any particular coding style
 * Any bundled rules are generalizable
 
-## My rules
