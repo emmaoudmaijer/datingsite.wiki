@@ -43,7 +43,7 @@ Ik heb gekozen om deze job story uit te werken:
 
 Dit leek mij een juiste keuze omdat ik me focus op het registreren van een account en je voorkeuren opgeven natuurlijk wel belangrijk is om te kunnen matchen met iemand anders. Ik zou ook kunnen matchen door zelf te filteren naar interesses, maar het leek mij leuk dat je al gematcht word op basis van de interesses die je in vult tijdens het registreren. 
 
-##Aanpak & hoe ga ik dit maken:
+## Aanpak & hoe ga ik dit maken:
 
 - [x] Formulier maken
 - [x] Algemene gegevens op het formulier zetten
