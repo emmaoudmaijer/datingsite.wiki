@@ -16,6 +16,6 @@
 
 * https://www.codereadability.com/what-are-javascript-linters/
 
-* https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm'> Designed by Macrovector
+* https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm' Designed by Macrovector
 
 * https://www.w3schools.com/css/css3_animations.asp
