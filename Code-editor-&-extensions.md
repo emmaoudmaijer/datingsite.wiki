@@ -14,3 +14,44 @@ Vs code is nog steeds makkelijk te gebruiken, maar bevat veel meer features dan 
 * De extensions zijn makkelijker te installeren en sneller.
 * Er zijn veel meer extensions aanwezig dan bij Brackets.
 * Als je nieuw bent bij Vs code kun je makkelijk leren en zijn er verschillende tutorials aanwezig
+
+## My rules
+
+```
+"eslintConfig": {
+  "env": {
+    "browser": true,
+    "commonjs": true,
+    "es6": true,
+    "node": true
+  },
+  "extends": "eslint:recommended",
+  "parserOptions": {
+    "ecmaVersion": 2018
+  },
+  "rules": {
+    "indent": [
+      "error",
+      "tab"
+    ],
+    "linebreak-style": [
+      "error",
+      "unix"
+    ],
+    "quotes": [
+      "error",
+      "single"
+    ],
+    "no-var": "error"
+  }
+},
+"stylelint": {
+  "extends": "stylelint-config-standard",
+  "rules": {
+    "indentation": "tab",
+    "number-leading-zero": "never",
+    "no-descending-specificity": null
+  }
+}
+}
+```
