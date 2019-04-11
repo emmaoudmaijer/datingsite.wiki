@@ -63,9 +63,9 @@ Op Pepper kunnen gebruikers zoeken naar hobby’s en andere interesses van mense
 ### User interactions:
 Pepper is anders dan andere datingsites. Bij Pepper maak je een collage van jouw interesses in plaats van een lange beschrijving. Je bent dus creatief bezig. Het datingprofiel is een combinatie van selfies, hobby’s en overige interesses van de matches. Als je dan interesse in iemand hebt kan je een foto liken of reactie plaatsen op diegene zijn of haar profiel. Ook kan een gebruiker een online training doen om iemand te snel te vinden.
 
-## Conclusie:
+# Conclusie:
 Ik heb gekozen voor de datingsite pepper. Ik vind deze huisstijl het mooiste en ik vind pepper het leukste concept hebben om met elkaar te matchen.
 
 
-## Competitor analysis & User actions
+# Competitor analysis & User actions
 
