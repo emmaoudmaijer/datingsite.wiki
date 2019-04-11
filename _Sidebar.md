@@ -27,3 +27,5 @@
 9. [Test & resultaten](https://github.com/emmaoudmaijer/datingsite/wiki/Test-&-resultaten)
 
 10. [Reflectie](https://github.com/emmaoudmaijer/datingsite/wiki/Reflectie)
+
+11. [Bronnen](https://github.com/emmaoudmaijer/datingsite/wiki/Bronnen)
