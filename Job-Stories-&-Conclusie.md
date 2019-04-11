@@ -7,28 +7,35 @@ Ik heb verschillende job stories bedacht en deze in verschillende categorieën o
 
 ## Account aanmaken
 ```
-* Wanneer ik een date zoek wil ik mijn voorkeuren kunnen opgeven, 
+Wanneer ik een date zoek wil ik mijn voorkeuren kunnen opgeven, 
 zodat ik een leuke date kan vinden die bij me past. 
 ```
 ```
-* Wanneer ik een account aanmaak wil ik een foto kunnen uploaden,
+Wanneer ik een account aanmaak wil ik een foto kunnen uploaden,
  zodat andere mij kunnen zien.
 ```
 ```
-* Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date,
+Wanneer ik een account aanmaak wil ik kunnen aangeven wat mij leuk lijkt om te doen op een date,
  zodat ik daar ook op gematcht kan worden.
 ```
 ```
-* Wanneer ik een account aanmaak wil ik niet super veel invullen,
- zodat ik snel aan de slag kan met zoeken naar een date.
+Wanneer ik een account aanmaak wil ik niet super veel invullen,
+zodat ik snel aan de slag kan met zoeken naar een date.
 ```
 ## Matchen op interesses
-* Wanneer ik op de homepagina ben wil ik de interesses van andere zien zodat ik kan zien wat diegene leuk vindt.
 
-* Wanneer ik een date zoek wil ik zien wat diegene leuk vind om te doen als date zodat ik kan zien of dat echt overeen komt met mijn interesse. 
-
-* Wanneer ik gematcht word met iemand wil ik alle interesses van diegene nog eens zien zodat ik deze kan vergelijken.
-
+```
+Wanneer ik op de homepagina ben wil ik de interesses van andere zien,
+zodat ik kan zien wat diegene leuk vindt.
+```
+```
+Wanneer ik een date zoek wil ik zien wat diegene leuk vind om te doen als date,
+zodat ik kan zien of dat echt overeen komt met mijn interesse. 
+```
+```
+Wanneer ik gematcht word met iemand wil ik alle interesses van diegene nog eens zien,
+zodat ik deze kan vergelijken.
+```
 
 ## Conclusie/ gekozen job story:
 Ik heb gekozen om deze job story uit te werken:
