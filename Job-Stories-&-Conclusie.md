@@ -52,3 +52,10 @@ Dit leek mij een juiste keuze omdat ik me focus op het registreren van een accou
 - [x] Inloggen met dat account
 - [x] Pagina met interesses waar je gematcht word
 
+## User requirements list
+
+* Login page, inloggen op je account
+* Account detail page, profiel pagina waar je je gegevens kunt vinden
+* Register page, waar je een account op kunt maken
+* Pagina met alle matches (optioneel)
+* Gebruikers met elkaar matchen (optioneel)
