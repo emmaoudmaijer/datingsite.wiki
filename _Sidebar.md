@@ -12,7 +12,7 @@
 
  **Week 3**
 
-5. [Linters](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+5. [Linters](https://github.com/emmaoudmaijer/datingsite/wiki/Linters)
 
 6. [Code editor](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
