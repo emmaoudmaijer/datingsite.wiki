@@ -1,5 +1,5 @@
 # Feliz
-welkom op mijn datingsite wiki!
+Welkom op mijn datingsite wiki!
 
 Dit is mijn datingapp voor project Tech. Dit is een project voor mijn studie communication and multimedia design. Over dit project heb ik ongeveer 10 weken gedaan. De link naar de repository van de opdracht over het project vind je hier:
 [Project tech repository](https://github.com/cmda-bt/pt-course-18-19)
