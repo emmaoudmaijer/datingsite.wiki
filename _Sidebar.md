@@ -14,7 +14,7 @@
 
 5. [Linters](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
-6. [Onderzoek](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
+6. [Code editor](https://github.com/emmaoudmaijer/datingsite/wiki/Onderzoek-datingsites)
 
 **Week 4**
 
