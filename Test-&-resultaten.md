@@ -3,9 +3,13 @@
 ## Vragen
 
 1 Hoe ziet de site eruit?
+
 2 Maak een account aan en vertel je stappen
+
 3 Kan er nog wat verandert worden aan het formulier?
+
 4 Wat kan er nog toegevoegd worden?
+
 5 Wat kan er beter?
 
 ### Test 1 met Youp
