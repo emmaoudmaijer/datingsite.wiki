@@ -25,5 +25,6 @@
 
 
 Hulp:
-Marcel Oudmaijer
-Thijs Spijker
+* Marcel Oudmaijer
+
+* Thijs Spijker
