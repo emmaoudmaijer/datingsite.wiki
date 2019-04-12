@@ -24,7 +24,6 @@
 
 * https://stackoverflow.com/questions/42276298/sliding-container-div
 
-* https://stackoverflow.com/questions/42276298/sliding-container-div
 
 Hulp:
 * Marcel Oudmaijer
