@@ -22,6 +22,8 @@
 
 * https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
 
+* https://stackoverflow.com/questions/42276298/sliding-container-div
+
 
 
 Hulp:
