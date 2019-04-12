@@ -12,3 +12,5 @@ Hier vind je mijn onderzoek van datingsites en alles wat te maken heeft met mijn
 Feliz is een dating site waarmee je gematcht word op basis van interests zoals sport, koken, films etc. Als je een account aanmaakt, geef je je voorkeuren op voor wat jij graag zou willen doen op een date of voor wat je zoekt in een bepaald persoon zodat je echt een goede match krijgt. Na het aanmaken van een account word je gematcht op basis van deze interesses die je invult op je account tijdens het registreren. 
 
 Ik heb de feature Accounts uitgewerkt. Je kan met deze app nu nog een account aanmaken en inloggen op je account. Je gegevens kun je terug zien op de detail pagina. 
+
+![app](images/Schermen.png)
