@@ -19,3 +19,11 @@
 * https://nl.freepik.com/vrije-vector/smartphone-ontwerpmalplaatjes-geplaatst-vlak-geisoleerde-vectorillustratie_4027740.htm' Designed by Macrovector
 
 * https://www.w3schools.com/css/css3_animations.asp
+
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function
+
+
+
+Hulp:
+Marcel Oudmaijer
+Thijs Spijker
